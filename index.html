@@ -58,8 +58,8 @@ footer{background:#211f1e;color:#eee;padding:28px;text-align:center}
 <div class="card"><div class="metric">50 Hz</div><strong>PI control update rate</strong><p class="muted">The supplied runPI() routine executes every 20 ms. Receiver measurements are transmitted every 10 ms.</p></div>
 </div>
 <div class="pair">
-<figure><img class="photo" src="assets/coils_farther.jpg" alt="Oscilloscope showing smaller received waveform with coils farther apart"><figcaption>Inductors farther apart: the received waveform is smaller.</figcaption></figure>
-<figure><img class="photo" src="assets/coils_closer.jpg" alt="Oscilloscope showing larger received waveform with coils closer together"><figcaption>Inductors at a closer distance: the received waveform is larger.</figcaption></figure>
+<figure><img class="photo" src="coils_farther.jpg" alt="Oscilloscope showing smaller received waveform with coils farther apart"><figcaption>Inductors farther apart: the received waveform is smaller.</figcaption></figure>
+<figure><img class="photo" src="coils_closer.jpg" alt="Oscilloscope showing larger received waveform with coils closer together"><figcaption>Inductors at a closer distance: the received waveform is larger.</figcaption></figure>
 </div>
 </section>
 
@@ -76,13 +76,13 @@ footer{background:#211f1e;color:#eee;padding:28px;text-align:center}
 <p>The firmware calculates the voltage error, updates the integral term, and forms the duty command. It clamps the duty between 0 and DUTY_MAX and conditionally integrates during saturation to reduce integral windup.</p>
 <p><strong>Kp:</strong> 0.01 duty/V &nbsp; <strong>Ki:</strong> 0.5 duty/(V·s) &nbsp; <strong>Control period:</strong> 20 ms (50 Hz)</p>
 </div>
-<figure><img class="photo" src="assets/hardware_labeled.jpg" alt="Labeled photograph of receiver, inductors, transmitter, and control system"><figcaption>Hardware: receiver, inductors, transmitter, and control system.</figcaption></figure>
+<figure><img class="photo" src="hardware_labeled.jpg" alt="Labeled photograph of receiver, inductors, transmitter, and control system"><figcaption>Hardware: receiver, inductors, transmitter, and control system.</figcaption></figure>
 </section>
 
 <section id="results">
 <h2>Results and limitations</h2>
 <p>The final coil characterization is approximately 18 µH with 133 nF and 19 µH with 147 nF. The oscilloscope captures show that the received secondary-coil waveform is smaller when the coils are farther apart and larger when they are closer together.</p>
-<figure><img class="photo" src="assets/output_secondary_scope.jpg" alt="Oscilloscope trace across the secondary inductor"><figcaption>Output voltage across secondary inductor.</figcaption></figure>
+<figure><img class="photo" src="output_secondary_scope.jpg" alt="Oscilloscope trace across the secondary inductor"><figcaption>Output voltage across secondary inductor.</figcaption></figure>
 <p>The final reference is 1.3 V, with a ±10% band of 1.17–1.43 V. The supplied PI routine uses Kp = 0.01 duty/V and Ki = 0.5 duty/(V·s), updates every 20 ms, and applies conditional integration at the duty limits. An earlier integrated-system test record reports approximately 0.75 V at the load while using a 5 V reference; this earlier result is not a measurement at the final 1.3 V reference. The available evidence demonstrates the effect of coil separation on the received waveform, but does not establish final-setpoint regulation or disturbance-recovery performance.</p>
 </section>
 
@@ -90,12 +90,12 @@ footer{background:#211f1e;color:#eee;padding:28px;text-align:center}
 <h2>Video and project photos</h2>
 <p>The following clip shows the coil-distance oscilloscope test from which the two comparison stills above were taken.</p>
 <video controls preload="metadata" playsinline>
-  <source src="assets/coil_distance_test.mp4" type="video/mp4">
-  Your browser does not support embedded video. <a href="assets/coil_distance_test.mp4">Open the video file</a>.
+  <source src="coil_distance_test.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="coil_distance_test.mp4">Open the video file</a>.
 </video>
 <div class="grid">
-<figure><img class="photo" src="assets/project_poster.jpg" alt="Project poster"><figcaption>Project poster.</figcaption></figure>
-<figure><img class="photo" src="assets/hardware_labeled.jpg" alt="Labeled project hardware"><figcaption>Integrated hardware overview.</figcaption></figure>
+<figure><img class="photo" src="project_poster.jpg" alt="Project poster"><figcaption>Project poster.</figcaption></figure>
+<figure><img class="photo" src="hardware_labeled.jpg" alt="Labeled project hardware"><figcaption>Integrated hardware overview.</figcaption></figure>
 </div>
 </section>
 
